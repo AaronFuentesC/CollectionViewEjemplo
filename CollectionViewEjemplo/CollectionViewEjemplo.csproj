@@ -60,6 +60,16 @@
 	</ItemGroup>
 
 	<ItemGroup>
+	  <AndroidResource Remove="Resources\Images\laliga\**" />
+	  <Compile Remove="Resources\Images\laliga\**" />
+	  <EmbeddedResource Remove="Resources\Images\laliga\**" />
+	  <MauiCss Remove="Resources\Images\laliga\**" />
+	  <MauiImage Remove="Resources\Images\laliga\**" />
+	  <MauiXaml Remove="Resources\Images\laliga\**" />
+	  <None Remove="Resources\Images\laliga\**" />
+	</ItemGroup>
+
+	<ItemGroup>
 		<PackageReference Include="Microsoft.Maui.Controls" Version="$(MauiVersion)" />
 		<PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="9.0.0" />
 	</ItemGroup>

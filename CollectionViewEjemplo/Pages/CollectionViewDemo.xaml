@@ -1,50 +1,54 @@
-<?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="CollectionViewEjemplo.Pages.CollectionViewDemo"
-             Title="CollectionViewDemo">
-    <CollectionView x:Name="collectionView" ItemsLayout="VerticalGrid" SelectionMode="Single">
-        <!-- <CollectionView.ItemsSource>
-            <x:Array Type="{x:Type x:String}">
-                <x:String>Item 1</x:String>
-                <x:String>Item 2</x:String>
-                <x:String>Item 3</x:String>
-                <x:String>Item 4</x:String>
-                <x:String>Item 5</x:String>
-                <x:String>Item 6</x:String>
-                <x:String>Item 7</x:String>
-            </x:Array>
-        </CollectionView.ItemsSource>
-            -->
-        <CollectionView.ItemTemplate>
-            <DataTemplate>
-                <Frame Margin="10" Padding="10">
-                    <Grid>
-                        <Grid.ColumnDefinitions>
-                            <ColumnDefinition Width="40" />
-                            <ColumnDefinition Width="*" />
-                        </Grid.ColumnDefinitions>
+             Title="Equipos">
 
-                        <Image
-                    Source="{Binding FlagUrl}"
-                    WidthRequest="40"
-                    HeightRequest="30"
-                    Aspect="AspectFit"
-                    Grid.Column="0" />
+    <Grid RowDefinitions="Auto,*">
 
-                        <VerticalStackLayout Grid.Column="1" Padding="10,0" VerticalOptions="Center">
-                            <Label Text="{Binding CountryName}"
-                           FontSize="Medium"
-                           FontAttributes="Bold" />
-                            <Label Text="{Binding IsoCode}"
-                           FontAttributes="Italic" />
-                        </VerticalStackLayout>
-                    </Grid>
-                </Frame>
-            </DataTemplate>
-        </CollectionView.ItemTemplate>
+        <!-- BOTONES -->
+        <ScrollView Orientation="Horizontal" Grid.Row="0">
+            <HorizontalStackLayout Padding="10" Spacing="10">
+                <Button Text="Premier League" Clicked="Premier_Clicked"/>
+                <Button Text="LaLiga" Clicked="LaLiga_Clicked"/>
+            </HorizontalStackLayout>
+        </ScrollView>
 
-    </CollectionView>
-    
+        <!-- Lista con los datos de cada equipo-->
+        <CollectionView x:Name="collectionView"
+                        Grid.Row="1"
+                        ItemsLayout="VerticalList">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame Margin="10" Padding="10">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="40"/>
+                                <ColumnDefinition Width="*"/>
+                            </Grid.ColumnDefinitions>
+                            <!--Se obtiene el escudo del equipo y se posiciona en la primera columna-->
+                            <Image Source="{Binding EquipoUrl}"
+                                   WidthRequest="40"
+                                   HeightRequest="40"
+                                   Aspect="AspectFit"/>
 
+                            <!--La primera columna es la 0, por lo que la segunda es la 1-->
+                            <VerticalStackLayout Grid.Column="1" 
+                                                 Padding="10,0"
+                                                 VerticalOptions="Center">
+                                <!--Se muestran los datos del equipo y se posicionan en la segunda columna-->
+                                <Label Text="{Binding NombreEquipo}"
+                                       FontAttributes="Bold"/>
+                                <Label Text="{Binding Liga}"
+                                       FontAttributes="Italic"/>
+                                <Label Text="{Binding añoFundacion, StringFormat='Fundado en {0}'}"
+                                       FontSize="Small"
+                                       TextColor="Gray"/>
+                            </VerticalStackLayout>
+                        </Grid>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+    </Grid>
 </ContentPage>
