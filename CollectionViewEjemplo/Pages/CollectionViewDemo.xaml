@@ -16,7 +16,9 @@
         <!-- Lista con los datos de cada equipo-->
         <CollectionView x:Name="collectionView"
                         Grid.Row="1"
-                        ItemsLayout="VerticalList">
+                        ItemsLayout="VerticalList"
+                        SelectionMode="Single"
+                        SelectionChanged="OnEquipoSelected">
             <CollectionView.ItemTemplate>
                 <DataTemplate>
                     <Frame Margin="10" Padding="10">
