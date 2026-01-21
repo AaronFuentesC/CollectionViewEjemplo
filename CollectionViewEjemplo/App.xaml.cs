@@ -7,7 +7,8 @@ namespace CollectionViewEjemplo
         public App()
         {
             InitializeComponent();
-            MainPage = new NavigationPage(new CollectionViewDemo());
+            MainPage = new CollectionViewDemo();
+
         }
 
     }
