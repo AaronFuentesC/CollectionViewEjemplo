@@ -25,9 +25,9 @@ public partial class CollectionViewDemo : ContentPage
     }
     // Metodo para obtener la lista de equipos
     private List<Equipo> GetEquipos()
-	{
-		return new List<Equipo>
-		{
+    {
+        return new List<Equipo>
+        {
             //Equipos de la Premier League
 
             new Equipo{
@@ -558,7 +558,7 @@ public partial class CollectionViewDemo : ContentPage
 
 
         };
-	}
+    }
     //Logica de los botones
     private void Premier_Clicked(object sender, EventArgs e)
     {
