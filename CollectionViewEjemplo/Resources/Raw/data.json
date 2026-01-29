@@ -1,0 +1,1828 @@
+[
+
+    {
+        "NombreEquipo": "Manchester United",
+        "Liga": "Premier League",
+        "EquipoUrl": "https://media.api-sports.io/football/teams/33.png",
+        "añoFundacion": 1878,
+        "Jugadores": [
+            {
+                "Nombre": "André Onana",
+                "Posicion": "Portero",
+                "Dorsal": 1
+            },
+            {
+                "Nombre": "Lisandro Martínez",
+                "Posicion": "Defensa",
+                "Dorsal": 6
+            },
+            {
+                "Nombre": "Bruno Fernandes",
+                "Posicion": "Centrocampista",
+                "Dorsal": 8
+            },
+            {
+                "Nombre": "Marcus Rashford",
+                "Posicion": "Delantero",
+                "Dorsal": 10
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Newcastle United",
+        "Liga": "Premier League",
+        "EquipoUrl": "https://media.api-sports.io/football/teams/34.png",
+        "añoFundacion": 1892,
+        "Jugadores": [
+            {
+                "Nombre": "Nick Pope",
+                "Posicion": "Portero",
+                "Dorsal": 1
+            },
+            {
+                "Nombre": "Kieran Trippier",
+                "Posicion": "Defensa",
+                "Dorsal": 2
+            },
+            {
+                "Nombre": "Bruno Guimarães",
+                "Posicion": "Centrocampista",
+                "Dorsal": 39
+            },
+            {
+                "Nombre": "Alexander Isak",
+                "Posicion": "Delantero",
+                "Dorsal": 14
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Bournemouth",
+        "Liga": "Premier League",
+        "EquipoUrl": "https://media.api-sports.io/football/teams/35.png",
+        "añoFundacion": 1899,
+        "Jugadores": [
+            {
+                "Nombre": "Neto",
+                "Posicion": "Portero",
+                "Dorsal": 1
+            },
+            {
+                "Nombre": "Marcos Senesi",
+                "Posicion": "Defensa",
+                "Dorsal": 25
+            },
+            {
+                "Nombre": "Lewis Cook",
+                "Posicion": "Centrocampista",
+                "Dorsal": 8
+            },
+            {
+                "Nombre": "Dominic Solanke",
+                "Posicion": "Delantero",
+                "Dorsal": 9
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Fulham",
+        "Liga": "Premier League",
+        "EquipoUrl": "https://media.api-sports.io/football/teams/36.png",
+        "añoFundacion": 1879,
+        "Jugadores": [
+            {
+                "Nombre": "Bernd Leno",
+                "Posicion": "Portero",
+                "Dorsal": 17
+            },
+            {
+                "Nombre": "Tosin Adarabioyo",
+                "Posicion": "Defensa",
+                "Dorsal": 4
+            },
+            {
+                "Nombre": "João Palhinha",
+                "Posicion": "Centrocampista",
+                "Dorsal": 26
+            },
+            {
+                "Nombre": "Raúl Jiménez",
+                "Posicion": "Delantero",
+                "Dorsal": 9
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Wolverhampton Wanderers",
+        "Liga": "Premier League",
+        "EquipoUrl": "https://media.api-sports.io/football/teams/39.png",
+        "añoFundacion": 1877,
+        "Jugadores": [
+            {
+                "Nombre": "José Sá",
+                "Posicion": "Portero",
+                "Dorsal": 1
+            },
+            {
+                "Nombre": "Max Kilman",
+                "Posicion": "Defensa",
+                "Dorsal": 23
+            },
+            {
+                "Nombre": "Rúben Neves",
+                "Posicion": "Centrocampista",
+                "Dorsal": 8
+            },
+            {
+                "Nombre": "Pedro Neto",
+                "Posicion": "Delantero",
+                "Dorsal": 7
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Liverpool",
+        "Liga": "Premier League",
+        "EquipoUrl": "https://media.api-sports.io/football/teams/40.png",
+        "añoFundacion": 1892,
+        "Jugadores": [
+            {
+                "Nombre": "Alisson Becker",
+                "Posicion": "Portero",
+                "Dorsal": 1
+            },
+            {
+                "Nombre": "Virgil van Dijk",
+                "Posicion": "Defensa",
+                "Dorsal": 4
+            },
+            {
+                "Nombre": "Dominik Szoboszlai",
+                "Posicion": "Centrocampista",
+                "Dorsal": 8
+            },
+            {
+                "Nombre": "Mohamed Salah",
+                "Posicion": "Delantero",
+                "Dorsal": 11
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Sunderland AFC",
+        "Liga": "Premier League",
+        "EquipoUrl": "https://r2.thesportsdb.com/images/media/team/badge/tprtus1448813498.png",
+        "añoFundacion": 1879,
+        "Jugadores": [
+            {
+                "Nombre": "Anthony Patterson",
+                "Posicion": "Portero",
+                "Dorsal": 1
+            },
+            {
+                "Nombre": "Luke O'Nien",
+                "Posicion": "Defensa",
+                "Dorsal": 13
+            },
+            {
+                "Nombre": "Dan Neil",
+                "Posicion": "Centrocampista",
+                "Dorsal": 24
+            },
+            {
+                "Nombre": "Jack Clarke",
+                "Posicion": "Delantero",
+                "Dorsal": 20
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Arsenal",
+        "Liga": "Premier League",
+        "EquipoUrl": "https://media.api-sports.io/football/teams/42.png",
+        "añoFundacion": 1886,
+        "Jugadores": [
+            {
+                "Nombre": "David Raya",
+                "Posicion": "Portero",
+                "Dorsal": 22
+            },
+            {
+                "Nombre": "William Saliba",
+                "Posicion": "Defensa",
+                "Dorsal": 2
+            },
+            {
+                "Nombre": "Martin Ødegaard",
+                "Posicion": "Centrocampista",
+                "Dorsal": 8
+            },
+            {
+                "Nombre": "Bukayo Saka",
+                "Posicion": "Delantero",
+                "Dorsal": 7
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Burnley",
+        "Liga": "Premier League",
+        "EquipoUrl": "https://media.api-sports.io/football/teams/44.png",
+        "añoFundacion": 1882,
+        "Jugadores": [
+            {
+                "Nombre": "James Trafford",
+                "Posicion": "Portero",
+                "Dorsal": 1
+            },
+            {
+                "Nombre": "Jordan Beyer",
+                "Posicion": "Defensa",
+                "Dorsal": 5
+            },
+            {
+                "Nombre": "Josh Brownhill",
+                "Posicion": "Centrocampista",
+                "Dorsal": 8
+            },
+            {
+                "Nombre": "Lyle Foster",
+                "Posicion": "Delantero",
+                "Dorsal": 17
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Everton",
+        "Liga": "Premier League",
+        "EquipoUrl": "https://media.api-sports.io/football/teams/45.png",
+        "añoFundacion": 1878,
+        "Jugadores": [
+            {
+                "Nombre": "Jordan Pickford",
+                "Posicion": "Portero",
+                "Dorsal": 1
+            },
+            {
+                "Nombre": "James Tarkowski",
+                "Posicion": "Defensa",
+                "Dorsal": 6
+            },
+            {
+                "Nombre": "Abdoulaye Doucouré",
+                "Posicion": "Centrocampista",
+                "Dorsal": 16
+            },
+            {
+                "Nombre": "Dominic Calvert-Lewin",
+                "Posicion": "Delantero",
+                "Dorsal": 9
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Tottenham Hotspur",
+        "Liga": "Premier League",
+        "EquipoUrl": "https://media.api-sports.io/football/teams/47.png",
+        "añoFundacion": 1882,
+        "Jugadores": [
+            {
+                "Nombre": "Guglielmo Vicario",
+                "Posicion": "Portero",
+                "Dorsal": 13
+            },
+            {
+                "Nombre": "Cristian Romero",
+                "Posicion": "Defensa",
+                "Dorsal": 17
+            },
+            {
+                "Nombre": "James Maddison",
+                "Posicion": "Centrocampista",
+                "Dorsal": 10
+            },
+            {
+                "Nombre": "Heung-min Son",
+                "Posicion": "Delantero",
+                "Dorsal": 7
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "West Ham United",
+        "Liga": "Premier League",
+        "EquipoUrl": "https://media.api-sports.io/football/teams/48.png",
+        "añoFundacion": 1895,
+        "Jugadores": [
+            {
+                "Nombre": "Alphonse Areola",
+                "Posicion": "Portero",
+                "Dorsal": 23
+            },
+            {
+                "Nombre": "Kurt Zouma",
+                "Posicion": "Defensa",
+                "Dorsal": 4
+            },
+            {
+                "Nombre": "Lucas Paquetá",
+                "Posicion": "Centrocampista",
+                "Dorsal": 10
+            },
+            {
+                "Nombre": "Jarrod Bowen",
+                "Posicion": "Delantero",
+                "Dorsal": 20
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Chelsea",
+        "Liga": "Premier League",
+        "EquipoUrl": "https://media.api-sports.io/football/teams/49.png",
+        "añoFundacion": 1905,
+        "Jugadores": [
+            {
+                "Nombre": "Robert Sánchez",
+                "Posicion": "Portero",
+                "Dorsal": 1
+            },
+            {
+                "Nombre": "Thiago Silva",
+                "Posicion": "Defensa",
+                "Dorsal": 6
+            },
+            {
+                "Nombre": "Enzo Fernández",
+                "Posicion": "Centrocampista",
+                "Dorsal": 8
+            },
+            {
+                "Nombre": "Nicolas Jackson",
+                "Posicion": "Delantero",
+                "Dorsal": 15
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Manchester City",
+        "Liga": "Premier League",
+        "EquipoUrl": "https://media.api-sports.io/football/teams/50.png",
+        "añoFundacion": 1880,
+        "Jugadores": [
+            {
+                "Nombre": "Ederson",
+                "Posicion": "Portero",
+                "Dorsal": 31
+            },
+            {
+                "Nombre": "Rúben Dias",
+                "Posicion": "Defensa",
+                "Dorsal": 3
+            },
+            {
+                "Nombre": "Kevin De Bruyne",
+                "Posicion": "Centrocampista",
+                "Dorsal": 17
+            },
+            {
+                "Nombre": "Erling Haaland",
+                "Posicion": "Delantero",
+                "Dorsal": 9
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Brighton & Hove Albion",
+        "Liga": "Premier League",
+        "EquipoUrl": "https://media.api-sports.io/football/teams/51.png",
+        "añoFundacion": 1901,
+        "Jugadores": [
+            {
+                "Nombre": "Jason Steele",
+                "Posicion": "Portero",
+                "Dorsal": 23
+            },
+            {
+                "Nombre": "Lewis Dunk",
+                "Posicion": "Defensa",
+                "Dorsal": 5
+            },
+            {
+                "Nombre": "Pascal Groß",
+                "Posicion": "Centrocampista",
+                "Dorsal": 13
+            },
+            {
+                "Nombre": "João Pedro",
+                "Posicion": "Delantero",
+                "Dorsal": 9
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Crystal Palace",
+        "Liga": "Premier League",
+        "EquipoUrl": "https://media.api-sports.io/football/teams/52.png",
+        "añoFundacion": 1905,
+        "Jugadores": [
+            {
+                "Nombre": "Sam Johnstone",
+                "Posicion": "Portero",
+                "Dorsal": 1
+            },
+            {
+                "Nombre": "Marc Guéhi",
+                "Posicion": "Defensa",
+                "Dorsal": 6
+            },
+            {
+                "Nombre": "Eberechi Eze",
+                "Posicion": "Centrocampista",
+                "Dorsal": 10
+            },
+            {
+                "Nombre": "Michael Olise",
+                "Posicion": "Delantero",
+                "Dorsal": 7
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Brentford",
+        "Liga": "Premier League",
+        "EquipoUrl": "https://media.api-sports.io/football/teams/55.png",
+        "añoFundacion": 1889,
+        "Jugadores": [
+            {
+                "Nombre": "Mark Flekken",
+                "Posicion": "Portero",
+                "Dorsal": 1
+            },
+            {
+                "Nombre": "Ethan Pinnock",
+                "Posicion": "Defensa",
+                "Dorsal": 5
+            },
+            {
+                "Nombre": "Christian Nørgaard",
+                "Posicion": "Centrocampista",
+                "Dorsal": 6
+            },
+            {
+                "Nombre": "Ivan Toney",
+                "Posicion": "Delantero",
+                "Dorsal": 17
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Leeds United",
+        "Liga": "Premier League",
+        "EquipoUrl": "https://media.api-sports.io/football/teams/63.png",
+        "añoFundacion": 1919,
+        "Jugadores": [
+            {
+                "Nombre": "Illan Meslier",
+                "Posicion": "Portero",
+                "Dorsal": 1
+            },
+            {
+                "Nombre": "Pascal Struijk",
+                "Posicion": "Defensa",
+                "Dorsal": 5
+            },
+            {
+                "Nombre": "Tyler Adams",
+                "Posicion": "Centrocampista",
+                "Dorsal": 12
+            },
+            {
+                "Nombre": "Patrick Bamford",
+                "Posicion": "Delantero",
+                "Dorsal": 9
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Nottingham Forest",
+        "Liga": "Premier League",
+        "EquipoUrl": "https://media.api-sports.io/football/teams/65.png",
+        "añoFundacion": 1865,
+        "Jugadores": [
+            {
+                "Nombre": "Matt Turner",
+                "Posicion": "Portero",
+                "Dorsal": 1
+            },
+            {
+                "Nombre": "Murillo",
+                "Posicion": "Defensa",
+                "Dorsal": 5
+            },
+            {
+                "Nombre": "Morgan Gibbs-White",
+                "Posicion": "Centrocampista",
+                "Dorsal": 10
+            },
+            {
+                "Nombre": "Taiwo Awoniyi",
+                "Posicion": "Delantero",
+                "Dorsal": 9
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Aston Villa",
+        "Liga": "Premier League",
+        "EquipoUrl": "https://media.api-sports.io/football/teams/66.png",
+        "añoFundacion": 1874,
+        "Jugadores": [
+            {
+                "Nombre": "Emiliano Martínez",
+                "Posicion": "Portero",
+                "Dorsal": 1
+            },
+            {
+                "Nombre": "Ezri Konsa",
+                "Posicion": "Defensa",
+                "Dorsal": 4
+            },
+            {
+                "Nombre": "Douglas Luiz",
+                "Posicion": "Centrocampista",
+                "Dorsal": 6
+            },
+            {
+                "Nombre": "Ollie Watkins",
+                "Posicion": "Delantero",
+                "Dorsal": 11
+            }
+        ]
+    },
+
+    {
+        "NombreEquipo": "FC Barcelona",
+        "Liga": "LaLiga",
+        "EquipoUrl": "barcelona.png",
+        "añoFundacion": 1899,
+        "Jugadores": [
+            {
+                "Nombre": "Iñaki Peña",
+                "Posicion": "Portero",
+                "Dorsal": 13
+            },
+            {
+                "Nombre": "Alejandro Balde",
+                "Posicion": "Defensa",
+                "Dorsal": 3
+            },
+            {
+                "Nombre": "Ronald Araújo",
+                "Posicion": "Defensa",
+                "Dorsal": 4
+            },
+            {
+                "Nombre": "Pau Cubarsí",
+                "Posicion": "Defensa",
+                "Dorsal": 5
+            },
+            {
+                "Nombre": "Eric García",
+                "Posicion": "Defensa",
+                "Dorsal": 24
+            },
+            {
+                "Nombre": "Frenkie de Jong",
+                "Posicion": "Centrocampista",
+                "Dorsal": 21
+            },
+            {
+                "Nombre": "Pedri",
+                "Posicion": "Centrocampista",
+                "Dorsal": 8
+            },
+            {
+                "Nombre": "Gavi",
+                "Posicion": "Centrocampista",
+                "Dorsal": 30
+            },
+            {
+                "Nombre": "Lamine Yamal",
+                "Posicion": "Delantero",
+                "Dorsal": 10
+            },
+            {
+                "Nombre": "Ferran Torres",
+                "Posicion": "Delantero",
+                "Dorsal": 7
+            },
+            {
+                "Nombre": "Robert Lewandowski",
+                "Posicion": "Delantero",
+                "Dorsal": 9
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Real Madrid",
+        "Liga": "LaLiga",
+        "EquipoUrl": "real_madrid.png",
+        "añoFundacion": 1902,
+        "Jugadores": [
+            {
+                "Nombre": "Thibaut Courtois",
+                "Posicion": "Portero",
+                "Dorsal": 1
+            },
+            {
+                "Nombre": "Dani Carvajal",
+                "Posicion": "Defensa",
+                "Dorsal": 2
+            },
+            {
+                "Nombre": "Éder Militão",
+                "Posicion": "Defensa",
+                "Dorsal": 3
+            },
+            {
+                "Nombre": "David Alaba",
+                "Posicion": "Defensa",
+                "Dorsal": 4
+            },
+            {
+                "Nombre": "Fran García",
+                "Posicion": "Defensa",
+                "Dorsal": 12
+            },
+            {
+                "Nombre": "Federico Valverde",
+                "Posicion": "Centrocampista",
+                "Dorsal": 15
+            },
+            {
+                "Nombre": "Eduardo Camavinga",
+                "Posicion": "Centrocampista",
+                "Dorsal": 12
+            },
+            {
+                "Nombre": "Bellingham",
+                "Posicion": "Centrocampista",
+                "Dorsal": 5
+            },
+            {
+                "Nombre": "Vinícius Jr.",
+                "Posicion": "Delantero",
+                "Dorsal": 7
+            },
+            {
+                "Nombre": "Kylian Mbappé",
+                "Posicion": "Delantero",
+                "Dorsal": 9
+            },
+            {
+                "Nombre": "Rodrygo",
+                "Posicion": "Delantero",
+                "Dorsal": 11
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Atlético de Madrid",
+        "Liga": "LaLiga",
+        "EquipoUrl": "atletico.png",
+        "añoFundacion": 1903,
+        "Jugadores": [
+            {
+                "Nombre": "Jan Oblak",
+                "Posicion": "Portero",
+                "Dorsal": 13
+            },
+            {
+                "Nombre": "Stefan Savić",
+                "Posicion": "Defensa",
+                "Dorsal": 4
+            },
+            {
+                "Nombre": "Nahuel Molina",
+                "Posicion": "Defensa",
+                "Dorsal": 20
+            },
+            {
+                "Nombre": "José Giménez",
+                "Posicion": "Defensa",
+                "Dorsal": 2
+            },
+            {
+                "Nombre": "Rodrigo De Paul",
+                "Posicion": "Centrocampista",
+                "Dorsal": 5
+            },
+            {
+                "Nombre": "Koke",
+                "Posicion": "Centrocampista",
+                "Dorsal": 6
+            },
+            {
+                "Nombre": "Mauro Icardi",
+                "Posicion": "Delantero",
+                "Dorsal": 9
+            },
+            {
+                "Nombre": "Matheus Cunha",
+                "Posicion": "Delantero",
+                "Dorsal": 11
+            },
+            {
+                "Nombre": "Álvaro Morata",
+                "Posicion": "Delantero",
+                "Dorsal": 7
+            },
+            {
+                "Nombre": "Marcos Llorente",
+                "Posicion": "Centrocampista",
+                "Dorsal": 14
+            },
+            {
+                "Nombre": "Nahuel Arrondo",
+                "Posicion": "Defensa",
+                "Dorsal": 15
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Sevilla FC",
+        "Liga": "LaLiga",
+        "EquipoUrl": "sevilla.png",
+        "añoFundacion": 1890,
+        "Jugadores": [
+            {
+                "Nombre": "Marko Dmitrović",
+                "Posicion": "Portero",
+                "Dorsal": 25
+            },
+            {
+                "Nombre": "Alejandro Pozo",
+                "Posicion": "Defensa",
+                "Dorsal": 21
+            },
+            {
+                "Nombre": "Sergio Ramos",
+                "Posicion": "Defensa",
+                "Dorsal": 15
+            },
+            {
+                "Nombre": "Diego Carlos",
+                "Posicion": "Defensa",
+                "Dorsal": 3
+            },
+            {
+                "Nombre": "Jules Koundé",
+                "Posicion": "Defensa",
+                "Dorsal": 23
+            },
+            {
+                "Nombre": "Joan Jordán",
+                "Posicion": "Centrocampista",
+                "Dorsal": 14
+            },
+            {
+                "Nombre": "Isco",
+                "Posicion": "Centrocampista",
+                "Dorsal": 10
+            },
+            {
+                "Nombre": "Pape Gueye",
+                "Posicion": "Centrocampista",
+                "Dorsal": 18
+            },
+            {
+                "Nombre": "Nicolás González",
+                "Posicion": "Delantero",
+                "Dorsal": 22
+            },
+            {
+                "Nombre": "Youssef En-Nesyri",
+                "Posicion": "Delantero",
+                "Dorsal": 19
+            },
+            {
+                "Nombre": "Peque",
+                "Posicion": "Delantero",
+                "Dorsal": 11
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Real Betis",
+        "Liga": "LaLiga",
+        "EquipoUrl": "betis.png",
+        "añoFundacion": 1907,
+        "Jugadores": [
+            {
+                "Nombre": "Pau López",
+                "Posicion": "Portero",
+                "Dorsal": 13
+            },
+            {
+                "Nombre": "Héctor Bellerín",
+                "Posicion": "Defensa",
+                "Dorsal": 2
+            },
+            {
+                "Nombre": "Diego Llorente",
+                "Posicion": "Defensa",
+                "Dorsal": 4
+            },
+            {
+                "Nombre": "Marc Bartra",
+                "Posicion": "Defensa",
+                "Dorsal": 15
+            },
+            {
+                "Nombre": "Junior Firpo",
+                "Posicion": "Defensa",
+                "Dorsal": 18
+            },
+            {
+                "Nombre": "Isco",
+                "Posicion": "Centrocampista",
+                "Dorsal": 10
+            },
+            {
+                "Nombre": "Sergio Canales",
+                "Posicion": "Centrocampista",
+                "Dorsal": 21
+            },
+            {
+                "Nombre": "Guido Rodríguez",
+                "Posicion": "Centrocampista",
+                "Dorsal": 16
+            },
+            {
+                "Nombre": "Borja Iglesias",
+                "Posicion": "Delantero",
+                "Dorsal": 9
+            },
+            {
+                "Nombre": "Abde Ezzalzouli",
+                "Posicion": "Delantero",
+                "Dorsal": 22
+            },
+            {
+                "Nombre": "Cucho Hernández",
+                "Posicion": "Delantero",
+                "Dorsal": 7
+            }
+        ]
+    },
+
+    {
+        "NombreEquipo": "Real Sociedad",
+        "Liga": "LaLiga",
+        "EquipoUrl": "real_sociedad.png",
+        "añoFundacion": 1909,
+        "Jugadores": [
+            {
+                "Nombre": "Álex Remiro",
+                "Posicion": "Portero",
+                "Dorsal": 1
+            },
+            {
+                "Nombre": "Aihen Muñoz",
+                "Posicion": "Defensa",
+                "Dorsal": 3
+            },
+            {
+                "Nombre": "Robin Le Normand",
+                "Posicion": "Defensa",
+                "Dorsal": 4
+            },
+            {
+                "Nombre": "Arbilla",
+                "Posicion": "Defensa",
+                "Dorsal": 2
+            },
+            {
+                "Nombre": "Diego Rico",
+                "Posicion": "Defensa",
+                "Dorsal": 22
+            },
+            {
+                "Nombre": "Mikel Merino",
+                "Posicion": "Centrocampista",
+                "Dorsal": 8
+            },
+            {
+                "Nombre": "Asier Illarramendi",
+                "Posicion": "Centrocampista",
+                "Dorsal": 6
+            },
+            {
+                "Nombre": "David Silva",
+                "Posicion": "Centrocampista",
+                "Dorsal": 21
+            },
+            {
+                "Nombre": "Mikel Oyarzabal",
+                "Posicion": "Delantero",
+                "Dorsal": 10
+            },
+            {
+                "Nombre": "Alexander Isak",
+                "Posicion": "Delantero",
+                "Dorsal": 14
+            },
+            {
+                "Nombre": "Carlos Fernández",
+                "Posicion": "Delantero",
+                "Dorsal": 19
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Villarreal CF",
+        "Liga": "LaLiga",
+        "EquipoUrl": "villarreal.png",
+        "añoFundacion": 1923,
+        "Jugadores": [
+            {
+                "Nombre": "Gerónimo Rulli",
+                "Posicion": "Portero",
+                "Dorsal": 1
+            },
+            {
+                "Nombre": "Pau Torres",
+                "Posicion": "Defensa",
+                "Dorsal": 4
+            },
+            {
+                "Nombre": "Raúl Albiol",
+                "Posicion": "Defensa",
+                "Dorsal": 3
+            },
+            {
+                "Nombre": "Mario Gaspar",
+                "Posicion": "Defensa",
+                "Dorsal": 5
+            },
+            {
+                "Nombre": "Juan Foyth",
+                "Posicion": "Defensa",
+                "Dorsal": 18
+            },
+            {
+                "Nombre": "Dani Parejo",
+                "Posicion": "Centrocampista",
+                "Dorsal": 8
+            },
+            {
+                "Nombre": "Iborra",
+                "Posicion": "Centrocampista",
+                "Dorsal": 16
+            },
+            {
+                "Nombre": "Arnaut Danjuma",
+                "Posicion": "Delantero",
+                "Dorsal": 10
+            },
+            {
+                "Nombre": "Gerard Moreno",
+                "Posicion": "Delantero",
+                "Dorsal": 7
+            },
+            {
+                "Nombre": "Boulaye Dia",
+                "Posicion": "Delantero",
+                "Dorsal": 11
+            },
+            {
+                "Nombre": "Samuel Chukwueze",
+                "Posicion": "Delantero",
+                "Dorsal": 17
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Athletic Club",
+        "Liga": "LaLiga",
+        "EquipoUrl": "athletic_club.png",
+        "añoFundacion": 1898,
+        "Jugadores": [
+            {
+                "Nombre": "Unai Simón",
+                "Posicion": "Portero",
+                "Dorsal": 1
+            },
+            {
+                "Nombre": "Ander Capa",
+                "Posicion": "Defensa",
+                "Dorsal": 2
+            },
+            {
+                "Nombre": "Yeray Álvarez",
+                "Posicion": "Defensa",
+                "Dorsal": 5
+            },
+            {
+                "Nombre": "Íñigo Martínez",
+                "Posicion": "Defensa",
+                "Dorsal": 4
+            },
+            {
+                "Nombre": "Óscar de Marcos",
+                "Posicion": "Defensa",
+                "Dorsal": 20
+            },
+            {
+                "Nombre": "Oihan Sancet",
+                "Posicion": "Centrocampista",
+                "Dorsal": 8
+            },
+            {
+                "Nombre": "Mikel Vesga",
+                "Posicion": "Centrocampista",
+                "Dorsal": 6
+            },
+            {
+                "Nombre": "Unai Vencedor",
+                "Posicion": "Centrocampista",
+                "Dorsal": 21
+            },
+            {
+                "Nombre": "Iñaki Williams",
+                "Posicion": "Delantero",
+                "Dorsal": 11
+            },
+            {
+                "Nombre": "Raúl García",
+                "Posicion": "Delantero",
+                "Dorsal": 22
+            },
+            {
+                "Nombre": "Alex Berenguer",
+                "Posicion": "Delantero",
+                "Dorsal": 17
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Valencia CF",
+        "Liga": "LaLiga",
+        "EquipoUrl": "valencia.png",
+        "añoFundacion": 1919,
+        "Jugadores": [
+            {
+                "Nombre": "Giorgi Mamardashvili",
+                "Posicion": "Portero",
+                "Dorsal": 13
+            },
+            {
+                "Nombre": "José Gayà",
+                "Posicion": "Defensa",
+                "Dorsal": 14
+            },
+            {
+                "Nombre": "Hugo Guillamón",
+                "Posicion": "Defensa",
+                "Dorsal": 6
+            },
+            {
+                "Nombre": "Dimitri Foulquier",
+                "Posicion": "Defensa",
+                "Dorsal": 2
+            },
+            {
+                "Nombre": "Daniel Wass",
+                "Posicion": "Defensa",
+                "Dorsal": 16
+            },
+            {
+                "Nombre": "Pepelu",
+                "Posicion": "Centrocampista",
+                "Dorsal": 5
+            },
+            {
+                "Nombre": "Carlos Soler",
+                "Posicion": "Centrocampista",
+                "Dorsal": 8
+            },
+            {
+                "Nombre": "Samuel Lino",
+                "Posicion": "Delantero",
+                "Dorsal": 20
+            },
+            {
+                "Nombre": "Hugo Duro",
+                "Posicion": "Delantero",
+                "Dorsal": 9
+            },
+            {
+                "Nombre": "Mickaël Cuisance",
+                "Posicion": "Centrocampista",
+                "Dorsal": 21
+            },
+            {
+                "Nombre": "Ferran Torres",
+                "Posicion": "Delantero",
+                "Dorsal": 7
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Celta de Vigo",
+        "Liga": "LaLiga",
+        "EquipoUrl": "celta.png",
+        "añoFundacion": 1923,
+        "Jugadores": [
+            {
+                "Nombre": "Iván Villar",
+                "Posicion": "Portero",
+                "Dorsal": 1
+            },
+            {
+                "Nombre": "Hugo Mallo",
+                "Posicion": "Defensa",
+                "Dorsal": 2
+            },
+            {
+                "Nombre": "Jorge Sáenz",
+                "Posicion": "Defensa",
+                "Dorsal": 4
+            },
+            {
+                "Nombre": "Joseph Aidoo",
+                "Posicion": "Defensa",
+                "Dorsal": 5
+            },
+            {
+                "Nombre": "Brais Méndez",
+                "Posicion": "Centrocampista",
+                "Dorsal": 7
+            },
+            {
+                "Nombre": "Fran Beltrán",
+                "Posicion": "Centrocampista",
+                "Dorsal": 8
+            },
+            {
+                "Nombre": "Iago Aspas",
+                "Posicion": "Delantero",
+                "Dorsal": 10
+            },
+            {
+                "Nombre": "Thiago Galhardo",
+                "Posicion": "Delantero",
+                "Dorsal": 9
+            },
+            {
+                "Nombre": "Carles Pérez",
+                "Posicion": "Delantero",
+                "Dorsal": 11
+            },
+            {
+                "Nombre": "Óscar Mingueza",
+                "Posicion": "Defensa",
+                "Dorsal": 3
+            },
+            {
+                "Nombre": "Gabriel Veiga",
+                "Posicion": "Centrocampista",
+                "Dorsal": 14
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Getafe CF",
+        "Liga": "LaLiga",
+        "EquipoUrl": "getafe.png",
+        "añoFundacion": 1983,
+        "Jugadores": [
+            {
+                "Nombre": "David Soria",
+                "Posicion": "Portero",
+                "Dorsal": 1
+            },
+            {
+                "Nombre": "Damián Suárez",
+                "Posicion": "Defensa",
+                "Dorsal": 2
+            },
+            {
+                "Nombre": "Djené Dakonam",
+                "Posicion": "Defensa",
+                "Dorsal": 5
+            },
+            {
+                "Nombre": "Sergio Santos",
+                "Posicion": "Defensa",
+                "Dorsal": 3
+            },
+            {
+                "Nombre": "Jaime Mata",
+                "Posicion": "Delantero",
+                "Dorsal": 7
+            },
+            {
+                "Nombre": "Mauro Arambarri",
+                "Posicion": "Centrocampista",
+                "Dorsal": 6
+            },
+            {
+                "Nombre": "Borja Mayoral",
+                "Posicion": "Delantero",
+                "Dorsal": 9
+            },
+            {
+                "Nombre": "Nemanja Maksimović",
+                "Posicion": "Centrocampista",
+                "Dorsal": 8
+            },
+            {
+                "Nombre": "Marc Cucurella",
+                "Posicion": "Defensa",
+                "Dorsal": 11
+            },
+            {
+                "Nombre": "Carles Aleñá",
+                "Posicion": "Centrocampista",
+                "Dorsal": 10
+            },
+            {
+                "Nombre": "Arambarri",
+                "Posicion": "Centrocampista",
+                "Dorsal": 14
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Rayo Vallecano",
+        "Liga": "LaLiga",
+        "EquipoUrl": "rayo_vallecano.png",
+        "añoFundacion": 1924,
+        "Jugadores": [
+            {
+                "Nombre": "Stole Dimitrievski",
+                "Posicion": "Portero",
+                "Dorsal": 1
+            },
+            {
+                "Nombre": "Florian Lejeune",
+                "Posicion": "Defensa",
+                "Dorsal": 6
+            },
+            {
+                "Nombre": "Óscar Trejo",
+                "Posicion": "Centrocampista",
+                "Dorsal": 10
+            },
+            {
+                "Nombre": "Álvaro García",
+                "Posicion": "Delantero",
+                "Dorsal": 7
+            },
+            {
+                "Nombre": "Ivi López",
+                "Posicion": "Delantero",
+                "Dorsal": 9
+            },
+            {
+                "Nombre": "Sergio Moreno",
+                "Posicion": "Centrocampista",
+                "Dorsal": 8
+            },
+            {
+                "Nombre": "Isi Palazón",
+                "Posicion": "Delantero",
+                "Dorsal": 11
+            },
+            {
+                "Nombre": "Unai López",
+                "Posicion": "Centrocampista",
+                "Dorsal": 14
+            },
+            {
+                "Nombre": "Fran García",
+                "Posicion": "Defensa",
+                "Dorsal": 3
+            },
+            {
+                "Nombre": "Pathé Ciss",
+                "Posicion": "Defensa",
+                "Dorsal": 2
+            },
+            {
+                "Nombre": "Joni Montiel",
+                "Posicion": "Centrocampista",
+                "Dorsal": 16
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Deportivo Alavés",
+        "Liga": "LaLiga",
+        "EquipoUrl": "alaves.png",
+        "añoFundacion": 1921,
+        "Jugadores": [
+            {
+                "Nombre": "Antonio Sivera",
+                "Posicion": "Portero",
+                "Dorsal": 1
+            },
+            {
+                "Nombre": "Rubén Duarte",
+                "Posicion": "Defensa",
+                "Dorsal": 3
+            },
+            {
+                "Nombre": "Pere Pons",
+                "Posicion": "Centrocampista",
+                "Dorsal": 6
+            },
+            {
+                "Nombre": "Iván Martín",
+                "Posicion": "Centrocampista",
+                "Dorsal": 8
+            },
+            {
+                "Nombre": "Joselu",
+                "Posicion": "Delantero",
+                "Dorsal": 9
+            },
+            {
+                "Nombre": "Ximo Navarro",
+                "Posicion": "Defensa",
+                "Dorsal": 2
+            },
+            {
+                "Nombre": "Manu García",
+                "Posicion": "Centrocampista",
+                "Dorsal": 16
+            },
+            {
+                "Nombre": "Tachi",
+                "Posicion": "Defensa",
+                "Dorsal": 4
+            },
+            {
+                "Nombre": "Luis Rioja",
+                "Posicion": "Delantero",
+                "Dorsal": 11
+            },
+            {
+                "Nombre": "Édgar Méndez",
+                "Posicion": "Delantero",
+                "Dorsal": 7
+            },
+            {
+                "Nombre": "Jorge Sáenz",
+                "Posicion": "Defensa",
+                "Dorsal": 5
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Espanyol",
+        "Liga": "LaLiga",
+        "EquipoUrl": "espanyol.png",
+        "añoFundacion": 1900,
+        "Jugadores": [
+            {
+                "Nombre": "Fernando Pacheco",
+                "Posicion": "Portero",
+                "Dorsal": 1
+            },
+            {
+                "Nombre": "Adrià Pedrosa",
+                "Posicion": "Defensa",
+                "Dorsal": 2
+            },
+            {
+                "Nombre": "Leandro Cabrera",
+                "Posicion": "Defensa",
+                "Dorsal": 3
+            },
+            {
+                "Nombre": "Diego López",
+                "Posicion": "Defensa",
+                "Dorsal": 13
+            },
+            {
+                "Nombre": "Aleix Vidal",
+                "Posicion": "Defensa",
+                "Dorsal": 4
+            },
+            {
+                "Nombre": "Keidi Bare",
+                "Posicion": "Centrocampista",
+                "Dorsal": 6
+            },
+            {
+                "Nombre": "Javi Puado",
+                "Posicion": "Delantero",
+                "Dorsal": 7
+            },
+            {
+                "Nombre": "Aleix Gómez",
+                "Posicion": "Centrocampista",
+                "Dorsal": 8
+            },
+            {
+                "Nombre": "Joselu",
+                "Posicion": "Delantero",
+                "Dorsal": 9
+            },
+            {
+                "Nombre": "David López",
+                "Posicion": "Centrocampista",
+                "Dorsal": 10
+            },
+            {
+                "Nombre": "Fran Mérida",
+                "Posicion": "Centrocampista",
+                "Dorsal": 11
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Elche CF",
+        "Liga": "LaLiga",
+        "EquipoUrl": "elche.png",
+        "añoFundacion": 1923,
+        "Jugadores": [
+            {
+                "Nombre": "Edgar Badía",
+                "Posicion": "Portero",
+                "Dorsal": 1
+            },
+            {
+                "Nombre": "Diego González",
+                "Posicion": "Defensa",
+                "Dorsal": 4
+            },
+            {
+                "Nombre": "Raúl Guti",
+                "Posicion": "Defensa",
+                "Dorsal": 2
+            },
+            {
+                "Nombre": "Fidel Chaves",
+                "Posicion": "Centrocampista",
+                "Dorsal": 14
+            },
+            {
+                "Nombre": "Lucas Boyé",
+                "Posicion": "Delantero",
+                "Dorsal": 9
+            },
+            {
+                "Nombre": "Iván Marcone",
+                "Posicion": "Centrocampista",
+                "Dorsal": 8
+            },
+            {
+                "Nombre": "Claudio Medina",
+                "Posicion": "Defensa",
+                "Dorsal": 3
+            },
+            {
+                "Nombre": "Darío Benedetto",
+                "Posicion": "Delantero",
+                "Dorsal": 19
+            },
+            {
+                "Nombre": "Josan",
+                "Posicion": "Centrocampista",
+                "Dorsal": 7
+            },
+            {
+                "Nombre": "Lucas Pérez",
+                "Posicion": "Delantero",
+                "Dorsal": 11
+            },
+            {
+                "Nombre": "Enzo Roco",
+                "Posicion": "Defensa",
+                "Dorsal": 5
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Levante UD",
+        "Liga": "LaLiga",
+        "EquipoUrl": "levante.png",
+        "añoFundacion": 1909,
+        "Jugadores": [
+            {
+                "Nombre": "Dani Cárdenas",
+                "Posicion": "Portero",
+                "Dorsal": 13
+            },
+            {
+                "Nombre": "Rúber Pier",
+                "Posicion": "Defensa",
+                "Dorsal": 4
+            },
+            {
+                "Nombre": "Álex Pascual",
+                "Posicion": "Defensa",
+                "Dorsal": 3
+            },
+            {
+                "Nombre": "José Campaña",
+                "Posicion": "Centrocampista",
+                "Dorsal": 21
+            },
+            {
+                "Nombre": "Pepelu",
+                "Posicion": "Centrocampista",
+                "Dorsal": 16
+            },
+            {
+                "Nombre": "Mohamed Bouldini",
+                "Posicion": "Delantero",
+                "Dorsal": 19
+            },
+            {
+                "Nombre": "Claudio Medina",
+                "Posicion": "Defensa",
+                "Dorsal": 5
+            },
+            {
+                "Nombre": "Borja Mayoral",
+                "Posicion": "Delantero",
+                "Dorsal": 9
+            },
+            {
+                "Nombre": "Miguelón",
+                "Posicion": "Defensa",
+                "Dorsal": 2
+            },
+            {
+                "Nombre": "Enis Bardhi",
+                "Posicion": "Centrocampista",
+                "Dorsal": 10
+            },
+            {
+                "Nombre": "José Luis Morales",
+                "Posicion": "Delantero",
+                "Dorsal": 7
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "RCD Mallorca",
+        "Liga": "LaLiga",
+        "EquipoUrl": "mallorca.png",
+        "añoFundacion": 1916,
+        "Jugadores": [
+            {
+                "Nombre": "Predrag Rajković",
+                "Posicion": "Portero",
+                "Dorsal": 13
+            },
+            {
+                "Nombre": "Antonio Raíllo",
+                "Posicion": "Defensa",
+                "Dorsal": 4
+            },
+            {
+                "Nombre": "Javi Chust",
+                "Posicion": "Defensa",
+                "Dorsal": 2
+            },
+            {
+                "Nombre": "Dani Rodríguez",
+                "Posicion": "Centrocampista",
+                "Dorsal": 21
+            },
+            {
+                "Nombre": "Vedat Muriqi",
+                "Posicion": "Delantero",
+                "Dorsal": 9
+            },
+            {
+                "Nombre": "Álex Alegría",
+                "Posicion": "Delantero",
+                "Dorsal": 11
+            },
+            {
+                "Nombre": "Antonio Sánchez",
+                "Posicion": "Centrocampista",
+                "Dorsal": 6
+            },
+            {
+                "Nombre": "Jaume Costa",
+                "Posicion": "Defensa",
+                "Dorsal": 3
+            },
+            {
+                "Nombre": "Mathieu Peybernes",
+                "Posicion": "Defensa",
+                "Dorsal": 5
+            },
+            {
+                "Nombre": "Salva Sevilla",
+                "Posicion": "Centrocampista",
+                "Dorsal": 8
+            },
+            {
+                "Nombre": "Iddrisu Baba",
+                "Posicion": "Centrocampista",
+                "Dorsal": 18
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "CA Osasuna",
+        "Liga": "LaLiga",
+        "EquipoUrl": "osasuna.png",
+        "añoFundacion": 1920,
+        "Jugadores": [
+            {
+                "Nombre": "Sergio Herrera",
+                "Posicion": "Portero",
+                "Dorsal": 1
+            },
+            {
+                "Nombre": "David García",
+                "Posicion": "Defensa",
+                "Dorsal": 5
+            },
+            {
+                "Nombre": "Aitor Fernández",
+                "Posicion": "Portero",
+                "Dorsal": 13
+            },
+            {
+                "Nombre": "Aridane",
+                "Posicion": "Defensa",
+                "Dorsal": 15
+            },
+            {
+                "Nombre": "Oier Sanjurjo",
+                "Posicion": "Defensa",
+                "Dorsal": 4
+            },
+            {
+                "Nombre": "Aimar Oroz",
+                "Posicion": "Centrocampista",
+                "Dorsal": 16
+            },
+            {
+                "Nombre": "Ante Budimir",
+                "Posicion": "Delantero",
+                "Dorsal": 9
+            },
+            {
+                "Nombre": "Jon Moncayola",
+                "Posicion": "Centrocampista",
+                "Dorsal": 8
+            },
+            {
+                "Nombre": "Rubén García",
+                "Posicion": "Centrocampista",
+                "Dorsal": 21
+            },
+            {
+                "Nombre": "Chimy Ávila",
+                "Posicion": "Delantero",
+                "Dorsal": 7
+            },
+            {
+                "Nombre": "Lucas Torró",
+                "Posicion": "Centrocampista",
+                "Dorsal": 6
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Real Valladolid",
+        "Liga": "LaLiga",
+        "EquipoUrl": "valladolid.png",
+        "añoFundacion": 1928,
+        "Jugadores": [
+            {
+                "Nombre": "Jordi Masip",
+                "Posicion": "Portero",
+                "Dorsal": 13
+            },
+            {
+                "Nombre": "Javi Sánchez",
+                "Posicion": "Defensa",
+                "Dorsal": 5
+            },
+            {
+                "Nombre": "Nacho Martínez",
+                "Posicion": "Defensa",
+                "Dorsal": 2
+            },
+            {
+                "Nombre": "Monchu",
+                "Posicion": "Centrocampista",
+                "Dorsal": 8
+            },
+            {
+                "Nombre": "Shon Weissman",
+                "Posicion": "Delantero",
+                "Dorsal": 9
+            },
+            {
+                "Nombre": "Salisu",
+                "Posicion": "Defensa",
+                "Dorsal": 3
+            },
+            {
+                "Nombre": "Javi Galán",
+                "Posicion": "Centrocampista",
+                "Dorsal": 16
+            },
+            {
+                "Nombre": "Óscar Plano",
+                "Posicion": "Centrocampista",
+                "Dorsal": 7
+            },
+            {
+                "Nombre": "Óscar Aranda",
+                "Posicion": "Centrocampista",
+                "Dorsal": 20
+            },
+            {
+                "Nombre": "Sergio León",
+                "Posicion": "Delantero",
+                "Dorsal": 11
+            },
+            {
+                "Nombre": "Kike Pérez",
+                "Posicion": "Centrocampista",
+                "Dorsal": 6
+            }
+        ]
+    },
+    {
+        "NombreEquipo": "Girona FC",
+        "Liga": "LaLiga",
+        "EquipoUrl": "girona.png",
+        "añoFundacion": 1930,
+        "Jugadores": [
+            {
+                "Nombre": "Paulo Gazzaniga",
+                "Posicion": "Portero",
+                "Dorsal": 1
+            },
+            {
+                "Nombre": "Darío Brézancic",
+                "Posicion": "Defensa",
+                "Dorsal": 2
+            },
+            {
+                "Nombre": "Daley Blind",
+                "Posicion": "Defensa",
+                "Dorsal": 3
+            },
+            {
+                "Nombre": "Jorge Cuenca",
+                "Posicion": "Defensa",
+                "Dorsal": 4
+            },
+            {
+                "Nombre": "Aleix García",
+                "Posicion": "Centrocampista",
+                "Dorsal": 6
+            },
+            {
+                "Nombre": "Arnau Martínez",
+                "Posicion": "Centrocampista",
+                "Dorsal": 8
+            },
+            {
+                "Nombre": "Artem Dovbyk",
+                "Posicion": "Delantero",
+                "Dorsal": 9
+            },
+            {
+                "Nombre": "Brian Oliván",
+                "Posicion": "Defensa",
+                "Dorsal": 12
+            },
+            {
+                "Nombre": "Christian Rivera",
+                "Posicion": "Centrocampista",
+                "Dorsal": 14
+            },
+            {
+                "Nombre": "Valery Fernández",
+                "Posicion": "Delantero",
+                "Dorsal": 17
+            },
+            {
+                "Nombre": "José Luis Espinosa",
+                "Posicion": "Delantero",
+                "Dorsal": 21
+            }
+        ]
+    }
+
+
+
+]

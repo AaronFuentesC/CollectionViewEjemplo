@@ -4,11 +4,20 @@ namespace CollectionViewEjemplo
 {
     public partial class App : Application
     {
-        public App()
+        public App(ServicioBDLocal servicioBDLocal)
         {
             InitializeComponent();
-            MainPage = new NavigationPage(new CollectionViewDemo());
-        }
 
+
+            Task.Run(async () =>
+            {
+                await servicioBDLocal.InicializarDatosAsync();
+            });
+
+            MainPage = new NavigationPage(
+                new CollectionViewDemo(servicioBDLocal));
+        }
     }
+
+
 }

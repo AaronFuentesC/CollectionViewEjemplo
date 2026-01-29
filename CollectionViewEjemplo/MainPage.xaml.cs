@@ -3,11 +3,21 @@
     public partial class MainPage : ContentPage
     {
         int count = 0;
+        private readonly ServicioBDLocal servicioBDLocal;
 
-        public MainPage()
+
+        public MainPage(ServicioBDLocal servicioBDLocal)
         {
             InitializeComponent();
+            this.servicioBDLocal = servicioBDLocal;
+            Task.Run(async () =>
+            {
+                // Ejemplo de uso del servicio de base de datos local
+                var equipos = await this.servicioBDLocal.ObtenerEquipos();
+                // Aquí puedes hacer algo con la lista de equipos obtenida
+            });
         }
+
 
         private void OnCounterClicked(object sender, EventArgs e)
         {
